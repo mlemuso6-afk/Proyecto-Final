@@ -1,0 +1,55 @@
+asm|ensamblador|Inserta codigo ensamblador.
+auto|auto|Deduccion automatica de tipo.
+bool|booleano|Tipo de dato logico verdadero/falso.
+break|romper|Rompe un ciclo o switch.
+case|caso|Etiqueta dentro de un switch.
+catch|capturar|Bloque que maneja excepciones.
+char|caracter|Tipo de dato caracter.
+class|clase|Define una clase.
+const|constante|Valor que no cambia.
+continue|continuar|Salta a la siguiente iteracion de un ciclo.
+default|defecto|Caso por defecto en un switch.
+delete|borrar|Libera memoria dinamica.
+do|hacer|Ejecuta un ciclo do-while.
+double|doble|Tipo de dato decimal doble precision.
+else|entonces|Bloque alternativo de un if.
+enum|enumeracion|Tipo de dato enumerado.
+extern|externo|Declara variable externa.
+false|falso|Valor booleano falso.
+float|flotante|Tipo de dato decimal simple.
+for|para|Estructura repetitiva con contador.
+goto|ir_a|Salta a una etiqueta especifica.
+if|si|Estructura condicional.
+inline|en_linea|Sugiere insercion de funcion en tiempo de compilacion.
+int|entero|Tipo de dato entero.
+long|largo|Tipo de dato entero largo.
+namespace|espacio_de_nombres|Agrupa identificadores.
+new|nuevo|Reserva memoria dinamica.
+operator|operador|Sobrecarga de operador.
+private|privado|Acceso privado dentro de una clase.
+protected|protegido|Acceso protegido en herencia.
+public|publico|Acceso publico en clase.
+return|retorno|Devuelve un valor de una funcion.
+short|corto|Tipo entero corto.
+signed|con_signo|Define numero con signo.
+sizeof|tamano|Obtiene el tamano en bytes.
+static|estatico|Asocia variable o metodo al tipo en lugar de instancia.
+struct|estructura|Agrupa datos bajo un mismo nombre.
+switch|seleccion|Estructura condicional multiple.
+template|plantilla|Define una funcion o clase generica.
+this|este|Puntero al objeto actual.
+throw|lanzar|Lanza una excepcion.
+true|verdadero|Valor booleano verdadero.
+try|intentar|Bloque que intenta ejecutar codigo.
+typedef|definir_tipo|Crea un alias de tipo.
+typeid|id_tipo|Devuelve informacion de tipo.
+typename|nombre_tipo|Declara nombre de tipo generico.
+union|union|Estructura que comparte memoria entre miembros.
+unsigned|sin_signo|Numero sin signo.
+using|usando|Permite usar nombres de espacios o tipos.
+virtual|virtual|Permite polimorfismo.
+void|vacio|Tipo sin valor.
+volatile|volatil|Indica variable que puede cambiar inesperadamente.
+while|mientras|Estructura repetitiva condicional.
+{|Inicio si|iniciar estructura
+}|fin entonces|Finalizar estructura
